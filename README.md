@@ -1,16 +1,21 @@
-# RustDrive
+<p align="center">
+  <img src="rustdrive-mark.png" alt="RustDrive blue R logo" width="92">
+</p>
 
-Turn your Android phone into a wireless controller for Euro Truck Simulator 2 and American Truck Simulator.
+<h1 align="center">RustDrive</h1>
 
-## Downloads
+<p align="center">Turn your Android phone into a wireless controller for Euro Truck Simulator 2 and American Truck Simulator.</p>
 
-- [Windows app — rustdrive.exe](https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/rustdrive.exe)
-- [Android app — app-debug.apk](https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/app-debug.apk) *(debug APK; not a Play Store release)*
+<p align="center">
+  <a href="https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/rustdrive.exe">🖥️ Windows EXE</a>
+  &nbsp;&nbsp; · &nbsp;&nbsp;
+  <a href="https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/app-debug.apk">📱 Android APK</a>
+</p>
 
 ## Setup
 
-1. Open rustdrive.exe on your Windows PC.
-2. Install and open app-debug.apk on your Android phone.
+1. Open `rustdrive.exe` on your Windows PC.
+2. Install and open `app-debug.apk` on your Android phone.
 3. Connect both devices to the same Wi-Fi, then scan the PC app's QR code with your phone.
 4. In the PC app, install the game plugin from **Plugins**, then restart ETS2 or ATS.
 
@@ -19,4 +24,4 @@ Turn your Android phone into a wireless controller for Euro Truck Simulator 2 an
 - Windows 10 or 11 and Android 8.0 or newer.
 - ViGEmBus on Windows for games to detect the virtual Xbox controller. RustDrive does not install drivers.
 
-The public page contains only this README and app downloads. GitHub verifies that builds compile; real-phone and in-game testing has not been completed.
+The public page contains the README, logo, and app downloads. GitHub Actions confirms that builds compile; real-phone and in-game testing has not been completed.
