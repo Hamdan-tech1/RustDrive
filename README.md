@@ -9,9 +9,9 @@
 <p align="center">
   <a href="https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/rustdrive.exe"><img src="assets/buttons/download-pc.svg" alt="Download PC"></a>
   &nbsp;
-  <a href="https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/app-debug.apk"><img src="assets/buttons/download-apk.svg" alt="Download APK"></a>
+  <a href="https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/app-debug.apk"><img src="assets/buttons/download-apk-lime.svg" alt="Download APK"></a>
   &nbsp;
-  <a href="#previews"><img src="assets/buttons/preview.svg" alt="Preview"></a>
+  <a href="#previews"><img src="assets/buttons/preview-red.svg" alt="Preview"></a>
 </p>
 
 ## Setup
