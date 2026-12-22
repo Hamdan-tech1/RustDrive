@@ -29,8 +29,8 @@
     <td align="center" width="50%"><strong>Steering</strong></td>
   </tr>
   <tr>
-    <td><img src="assets/previews/police.gif" alt="RustDrive police lights preview" width="420"></td>
-    <td><img src="assets/previews/steer.gif" alt="RustDrive steering preview" width="420"></td>
+    <td><img src="assets/previews/police-red-frame.gif" alt="RustDrive police lights preview" width="420"></td>
+    <td><img src="assets/previews/steer-red-frame.gif" alt="RustDrive steering preview" width="420"></td>
   </tr>
 </table>
 
