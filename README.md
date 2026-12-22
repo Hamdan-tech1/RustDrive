@@ -38,5 +38,3 @@
 
 - Windows 10 or 11 and Android 8.0 or newer.
 - ViGEmBus on Windows for games to detect the virtual Xbox controller. RustDrive does not install drivers.
-
-The public page contains the README, logo, previews, and app downloads. GitHub Actions confirms that builds compile; real-phone and in-game testing has not been completed.
