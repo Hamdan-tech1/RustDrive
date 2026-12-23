@@ -36,19 +36,7 @@ RustDrive has been tested for 3 hours.
 ## Setup
 
 <p align="center">
-  <a href="#download-the-apps"><img src="assets/setup/01-pc.svg" alt="1. Download PC EXE"></a><br>
-  ↓<br>
-  <a href="#download-the-apps"><img src="assets/setup/02-apk.svg" alt="2. Install Android APK"></a><br>
-  ↓<br>
-  <a href="#pair-your-phone"><img src="assets/setup/03-scan.svg" alt="3. Tap Scan QR on phone"></a><br>
-  ↓<br>
-  <a href="#pair-your-phone"><img src="assets/setup/04-show.svg" alt="4. Show QR on PC"></a><br>
-  ↓<br>
-  <a href="#pair-your-phone"><img src="assets/setup/05-pair.svg" alt="5. Scan the PC QR code"></a><br>
-  ↓<br>
-  <a href="#install-the-game-plugin"><img src="assets/setup/06-plugin.svg" alt="6. Install game plugin"></a><br>
-  ↓<br>
-  <a href="#launch-the-game"><img src="assets/setup/07-game.svg" alt="7. Launch ETS2 or ATS"></a>
+  <img src="assets/setup-tree.svg" alt="Setup flowchart showing PC and Android installation, QR pairing, plugin installation, and launching ETS2 or ATS" width="760">
 </p>
 
 ### Download the apps

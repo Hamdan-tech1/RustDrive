@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="444" viewBox="0 0 760 444" role="img" aria-labelledby="title desc">
+  <title id="title">RustDrive setup flowchart</title>
+  <desc id="desc">Download the Windows EXE and install the Android APK. Tap Scan QR on the phone, show the QR code on the PC, and scan it. Install the game plugin and launch ETS2 or ATS.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0l10 5L0 10z" fill="#8291a8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="444" rx="16" fill="#111821"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <text x="380" y="23" fill="#e7edf8" font-size="15" font-weight="700">Install the apps</text>
+  </g>
+  <g fill="none" stroke="#8291a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380 30v8H203v10" marker-end="url(#arrow)"/>
+    <path d="M380 38h177v10" marker-end="url(#arrow)"/>
+    <path d="M203 114v16h177v14H203v14" marker-end="url(#arrow)"/>
+    <path d="M557 114v16H380m0 14h177v14" marker-end="url(#arrow)"/>
+    <path d="M203 224v20h177v20" marker-end="url(#arrow)"/>
+    <path d="M557 224v20H380"/>
+    <path d="M380 330v17H203v18" marker-end="url(#arrow)"/>
+    <path d="M358 398h44" marker-end="url(#arrow)"/>
+  </g>
+  <g transform="translate(48 48)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#4c9aff" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#4c9aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="30" height="21" rx="3"/><path d="M16 23v6m-7 0h14"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">1. Download PC EXE</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">Open RustDrive on Windows</text>
+    </g>
+  </g>
+  <g transform="translate(402 48)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#a3e635" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="1" width="18" height="30" rx="4"/><path d="M13 5h6m-5 22h4"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">2. Install Android APK</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">Open RustDrive on your phone</text>
+    </g>
+  </g>
+  <g transform="translate(48 158)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#39c6d3" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#39c6d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11V4a2 2 0 0 1 2-2h7m10 0h7a2 2 0 0 1 2 2v7m0 10v7a2 2 0 0 1-2 2h-7m-10 0H4a2 2 0 0 1-2-2v-7"/><path d="M7 16h18"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">3. Tap Scan QR</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">On your phone</text>
+    </g>
+  </g>
+  <g transform="translate(402 158)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#b396ff" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#b396ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2h10v10H2zM20 2h10v10H20zM2 20h10v10H2z"/><path d="M5 5h4v4H5zM23 5h4v4h-4zM5 23h4v4H5zM17 17h5v5h-5zM25 16h5v5h-5zM17 25h5v5h-5zM25 25h5v5h-5z"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">4. Show QR on PC</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">In the Windows app</text>
+    </g>
+  </g>
+  <g transform="translate(225 264)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#4dc6ee" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#4dc6ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21l-3 3a6 6 0 0 1-8-8l6-6a6 6 0 0 1 8 0m3 1 3-3a6 6 0 0 1 8 8l-6 6a6 6 0 0 1-8 0M11 20l10-8"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">5. Scan the PC QR code</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">Keep both devices on the same Wi-Fi</text>
+    </g>
+  </g>
+  <g transform="translate(48 365)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#ffae55" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#ffae55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h8V5a4 4 0 0 1 8 0v3h8v8h3a4 4 0 0 1 0 8h-3v6H17v-3a4 4 0 0 0-8 0v3H3V20h3a4 4 0 0 0 0-8H3z"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">6. Install game plugin</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">Use Plugins in the PC app</text>
+    </g>
+  </g>
+  <g transform="translate(402 365)">
+    <rect width="310" height="66" rx="11" fill="#1d2735" stroke="#ff6474" stroke-width="2"/>
+    <g transform="translate(15 17)" fill="none" stroke="#ff6474" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8h14c4 0 6 4 7 9l1 6c1 5-4 7-7 3l-4-4h-8l-4 4c-3 4-8 2-7-3l1-6c1-5 3-9 7-9zM8 14v7m-3-3.5h6m11-2h1m3 4h1"/></g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="27" fill="#f1f5fc" font-size="16" font-weight="700">7. Launch ETS2 or ATS</text>
+      <text x="58" y="46" fill="#b4c0d2" font-size="12">Restart the game if already open</text>
+    </g>
+  </g>
+</svg>
