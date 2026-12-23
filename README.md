@@ -12,14 +12,43 @@
   <a href="https://github.com/Hamdan-tech1/RustDrive/releases/latest/download/app-debug.apk"><img src="assets/buttons/download-apk-lime.svg" alt="Download APK"></a>
   &nbsp;
   <a href="#previews"><img src="assets/buttons/preview-red.svg" alt="Preview"></a>
+  &nbsp;
+  <a href="#setup"><img src="assets/buttons/setup.svg" alt="Setup"></a>
 </p>
 
 ## Setup
 
-1. Open `rustdrive.exe` on your Windows PC.
-2. Install and open `app-debug.apk` on your Android phone.
-3. Connect both devices to the same Wi-Fi, then scan the PC app's QR code with your phone.
-4. In the PC app, install the game plugin from **Plugins**, then restart ETS2 or ATS.
+<p align="center">
+  <a href="#download-the-apps"><img src="assets/setup/01-pc.svg" alt="1. Download PC EXE"></a><br>
+  ↓<br>
+  <a href="#download-the-apps"><img src="assets/setup/02-apk.svg" alt="2. Install Android APK"></a><br>
+  ↓<br>
+  <a href="#pair-your-phone"><img src="assets/setup/03-scan.svg" alt="3. Tap Scan QR on phone"></a><br>
+  ↓<br>
+  <a href="#pair-your-phone"><img src="assets/setup/04-show.svg" alt="4. Show QR on PC"></a><br>
+  ↓<br>
+  <a href="#pair-your-phone"><img src="assets/setup/05-pair.svg" alt="5. Scan the PC QR code"></a><br>
+  ↓<br>
+  <a href="#install-the-game-plugin"><img src="assets/setup/06-plugin.svg" alt="6. Install game plugin"></a><br>
+  ↓<br>
+  <a href="#launch-the-game"><img src="assets/setup/07-game.svg" alt="7. Launch ETS2 or ATS"></a>
+</p>
+
+### Download the apps
+
+Download and open `rustdrive.exe` on Windows. Install and open `app-debug.apk` on Android using the buttons above.
+
+### Pair your phone
+
+Connect both devices to the same Wi-Fi. On the phone, tap **Scan QR**. On the PC, select **Show QR**, then scan the code with your phone.
+
+### Install the game plugin
+
+Open **Plugins** in the PC app and install the game plugin for ETS2 or ATS.
+
+### Launch the game
+
+Start ETS2 or ATS. If the game was already running, restart it after installing the plugin.
 
 ## Previews
 
