@@ -16,6 +16,23 @@
   <a href="#setup"><img src="assets/buttons/setup.svg" alt="Setup"></a>
 </p>
 
+## Previews
+
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>Police lights</strong></td>
+    <td align="center" width="50%"><strong>Steering</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/previews/police-red-frame.gif" alt="RustDrive police lights preview" width="420"></td>
+    <td><img src="assets/previews/steer-red-frame.gif" alt="RustDrive steering preview" width="420"></td>
+  </tr>
+</table>
+
+## Testing
+
+RustDrive has been tested for 3 hours.
+
 ## Setup
 
 <p align="center">
@@ -49,23 +66,6 @@ Open **Plugins** in the PC app and install the game plugin for ETS2 or ATS.
 ### Launch the game
 
 Start ETS2 or ATS. If the game was already running, restart it after installing the plugin.
-
-## Previews
-
-<table>
-  <tr>
-    <td align="center" width="50%"><strong>Police lights</strong></td>
-    <td align="center" width="50%"><strong>Steering</strong></td>
-  </tr>
-  <tr>
-    <td><img src="assets/previews/police-red-frame.gif" alt="RustDrive police lights preview" width="420"></td>
-    <td><img src="assets/previews/steer-red-frame.gif" alt="RustDrive steering preview" width="420"></td>
-  </tr>
-</table>
-
-## Testing
-
-RustDrive has been tested for 3 hours.
 
 ## Requirements
 
