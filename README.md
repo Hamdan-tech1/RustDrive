@@ -34,6 +34,10 @@
   </tr>
 </table>
 
+## Testing
+
+RustDrive has been tested for 3 hours.
+
 ## Requirements
 
 - Windows 10 or 11 and Android 8.0 or newer.
